@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6fb4e8">
+  <meta name="description" content="Family healthcare, dental care, lab services and pharmacy support in Kampala. Start a simple visit request on WhatsApp.">
+  <meta property="og:title" content="Mirembe Health | Family care in Kampala">
+  <meta property="og:description" content="Choose a service and branch, then continue on WhatsApp. Care, made easier.">
+  <meta property="og:type" content="website">
+  <title>Mirembe Health | Family care in Kampala</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f3049'/%3E%3Cpath d='M14 8h4v6h6v4h-6v6h-4v-6H8v-4h6z' fill='%23f5c44e'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Illustration sprite: soft 3D-style objects drawn with gradients, reused via <use>. -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="g-coral" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#ffb9ad"/><stop offset=".6" stop-color="#f0766c"/><stop offset="1" stop-color="#d4534c"/></radialGradient>
+      <radialGradient id="g-tooth" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset=".65" stop-color="#e9f3fa"/><stop offset="1" stop-color="#b6d1e4"/></radialGradient>
+      <linearGradient id="g-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#cde5f5" stop-opacity=".75"/></linearGradient>
+      <linearGradient id="g-liquid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0f5"/><stop offset="1" stop-color="#3f95d6"/></linearGradient>
+      <radialGradient id="g-yellow" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffe493"/><stop offset=".6" stop-color="#f5c44e"/><stop offset="1" stop-color="#dfa326"/></radialGradient>
+      <radialGradient id="g-pearl" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d4e1ea"/></radialGradient>
+    </defs>
+
+    <symbol id="art-heart" viewBox="0 0 120 120">
+      <ellipse cx="60" cy="110" rx="28" ry="5" fill="#1f3049" opacity=".1"/>
+      <path d="M60 102C20 74 14 46 32 31c14-11 26-3 28 8 2-11 14-19 28-8 18 15 12 43-28 71z" fill="url(#g-coral)"/>
+      <ellipse cx="42" cy="40" rx="9" ry="5" transform="rotate(-35 42 40)" fill="#fff" opacity=".4"/>
+    </symbol>
+
+    <symbol id="art-tooth" viewBox="0 0 120 120">
+      <ellipse cx="60" cy="110" rx="26" ry="5" fill="#1f3049" opacity=".1"/>
+      <path d="M36 24c10-6 18 2 24 2s14-8 24-2c14 8 10 30 4 46-4 14-6 30-14 30s-8-20-14-20-6 20-14 20-10-16-14-30C26 54 22 32 36 24z" fill="url(#g-tooth)"/>
+      <ellipse cx="42" cy="38" rx="8" ry="5" transform="rotate(-30 42 38)" fill="#fff" opacity=".8"/>
+    </symbol>
+
+    <symbol id="art-flask" viewBox="0 0 120 120">
+      <ellipse cx="60" cy="110" rx="32" ry="5" fill="#1f3049" opacity=".1"/>
+      <path d="M48 20h24v24l24 44c4 8 0 14-8 14H32c-8 0-12-6-8-14l24-44z" fill="url(#g-glass)" stroke="#a9cde6" stroke-width="2"/>
+      <path d="M34 70h52l10 18c4 8 0 14-8 14H32c-8 0-12-6-8-14z" fill="url(#g-liquid)"/>
+      <rect x="44" y="14" width="32" height="9" rx="4.5" fill="#fff" stroke="#a9cde6" stroke-width="2"/>
+      <circle cx="52" cy="88" r="4" fill="#fff" opacity=".55"/>
+      <circle cx="68" cy="80" r="3" fill="#fff" opacity=".5"/>
+    </symbol>
+
+    <symbol id="art-capsule" viewBox="0 0 120 120">
+      <ellipse cx="60" cy="110" rx="30" ry="5" fill="#1f3049" opacity=".1"/>
+      <g transform="rotate(-35 60 58)">
+        <path d="M32 42h28v32H32a16 16 0 0 1 0-32z" fill="url(#g-yellow)"/>
+        <path d="M60 42h28a16 16 0 0 1 0 32H60z" fill="url(#g-pearl)"/>
+        <rect x="28" y="46" width="52" height="6" rx="3" fill="#fff" opacity=".45"/>
+      </g>
+    </symbol>
+
+    <symbol id="art-cross" viewBox="0 0 120 120">
+      <ellipse cx="60" cy="110" rx="28" ry="5" fill="#1f3049" opacity=".1"/>
+      <path d="M48 18h24a8 8 0 0 1 8 8v22h22a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H80v22a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8V90H18a8 8 0 0 1-8-8V56a8 8 0 0 1 8-8h22V26a8 8 0 0 1 8-8z" fill="url(#g-yellow)"/>
+      <ellipse cx="50" cy="30" rx="8" ry="4" fill="#fff" opacity=".5"/>
+    </symbol>
+  </svg>
+
+  <!-- Floating navigation pill: hides while scrolling down, returns on scroll up. -->
+  <header class="site-nav" id="site-nav">
+    <a class="brand" href="#top" aria-label="Mirembe Health home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">mirembe<span>health</span></span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="#care">Care services</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#team">Our professionals</a>
+      <a href="#locations">Locations</a>
+    </nav>
+    <a class="btn btn-yellow btn-sm nav-cta" href="#book">Plan a visit</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: the headline stays pinned while the booking tablet slides up over it. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <div class="hero-copy">
+          <p class="eyebrow">Care, made easier in Kampala</p>
+          <h1 id="hero-title" class="display">Quality family care in Kampala, <span>without the waiting room.</span></h1>
+          <p class="lede">Everyday healthcare, dental care, lab services and pharmacy support, together in one calm, connected place.</p>
+          <a class="btn btn-yellow" href="#book">Plan your visit</a>
+        </div>
+        <svg class="art float art-heart" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-heart"/></svg>
+        <svg class="art float art-tooth" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-tooth"/></svg>
+        <svg class="art float art-flask" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-flask"/></svg>
+        <svg class="art float art-capsule" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-capsule"/></svg>
+      </div>
+
+      <div class="hero-devices">
+        <div class="tablet" id="book">
+          <div class="tablet-screen">
+            <div class="tablet-head">
+              <p class="eyebrow">Let’s get started</p>
+              <h2>Plan your visit</h2>
+              <p>Three quick details. No account needed.</p>
+            </div>
+            <form class="booking-form corner-frame" id="booking-form">
+              <label class="field">
+                <span>Department</span>
+                <select id="booking-department" required>
+                  <option value="Family consultation">Family consultation</option>
+                  <option value="Dental care">Dental care</option>
+                  <option value="Lab tests">Lab tests</option>
+                  <option value="Pharmacy support">Pharmacy support</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Branch</span>
+                <select id="booking-branch" required>
+                  <option value="Kololo">Kololo</option>
+                  <option value="Kira">Kira</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Preferred day</span>
+                <input id="booking-day" type="date" required>
+              </label>
+              <button class="btn btn-yellow booking-submit" type="submit">Continue on WhatsApp <span aria-hidden="true">↗</span></button>
+            </form>
+            <p class="fine"><span aria-hidden="true">ⓘ</span> Your request is sent only after you review it and press Send in WhatsApp. The clinic confirms availability.</p>
+          </div>
+          <span class="chip chip-review" aria-hidden="true">✓ You review before sending</span>
+          <span class="chip chip-branches" aria-hidden="true">Kololo · Kira</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- The rounded sheet that covers the sky. -->
+    <div class="sheet">
+
+      <section class="statement page-shell" aria-labelledby="statement-title">
+        <p class="eyebrow">A calmer way to ask for care</p>
+        <h2 id="statement-title" class="display">Healthcare shouldn’t start with a queue. <span>It should start with a message.</span></h2>
+        <p class="lede">Pick what you need and where, and we’ll prepare the message. You stay in control of what gets sent.</p>
+      </section>
+
+      <section class="section page-shell" id="care" aria-labelledby="care-title">
+        <div class="section-heading">
+          <p class="eyebrow">Care services</p>
+          <h2 id="care-title" class="display">What do you need <span>help with today?</span></h2>
+          <p class="lede">Start with the service that feels right. You can add more than one to your request.</p>
+        </div>
+
+        <div class="tiles" role="tablist" aria-label="Care service categories">
+          <button class="tile is-active" type="button" role="tab" id="tab-consultations" aria-selected="true" aria-controls="service-panel" data-filter="Consultations">
+            <span class="tile-art"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#art-heart"/></svg></span>
+            <span class="tile-label">Consultations</span>
+          </button>
+          <button class="tile" type="button" role="tab" id="tab-dental" aria-selected="false" aria-controls="service-panel" data-filter="Dental">
+            <span class="tile-art"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#art-tooth"/></svg></span>
+            <span class="tile-label">Dental</span>
+          </button>
+          <button class="tile" type="button" role="tab" id="tab-lab" aria-selected="false" aria-controls="service-panel" data-filter="Lab Tests">
+            <span class="tile-art"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#art-flask"/></svg></span>
+            <span class="tile-label">Lab tests</span>
+          </button>
+          <button class="tile" type="button" role="tab" id="tab-pharmacy" aria-selected="false" aria-controls="service-panel" data-filter="Pharmacy">
+            <span class="tile-art"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#art-capsule"/></svg></span>
+            <span class="tile-label">Pharmacy</span>
+          </button>
+        </div>
+
+        <div class="service-panel" id="service-panel" role="tabpanel" aria-labelledby="tab-consultations">
+          <div class="service-panel-head"><span id="service-heading">Consultations</span><span id="service-total">2 options</span></div>
+          <div class="service-list" id="service-list" aria-live="polite"></div>
+          <div class="service-selection">
+            <div class="selection-copy">
+              <span class="selection-count" id="selection-count">0</span>
+              <span><b>Selected for your request</b><small id="selection-note">Choose a service to add it here.</small></span>
+            </div>
+            <button class="btn btn-dark btn-sm" id="use-selections" type="button" disabled>Use my selections <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <p class="footnote">Service descriptions are a guide only. The care team will confirm suitability, timing and availability.</p>
+      </section>
+
+      <!-- HOW IT WORKS: heading pinned on the left, step cards stack over each other on the right. -->
+      <section class="section page-shell" id="how-it-works" aria-labelledby="how-title">
+        <div class="how-grid">
+          <div class="how-intro">
+            <p class="eyebrow">A clearer next step</p>
+            <h2 id="how-title" class="display">From “I need care” <span>to “I’m on my way”.</span></h2>
+            <p class="lede">No long forms or complicated steps. Just what you need to get started.</p>
+            <a class="btn btn-yellow" href="#book">Start a request</a>
+          </div>
+
+          <div class="step-stack">
+            <article class="step-card" id="step-1" style="--i:0">
+              <span class="step-pill">Step 1 · Choose</span>
+              <h3>Where would you like to visit?</h3>
+              <p>Choose the branch that is most convenient. Exact availability is confirmed by the clinic.</p>
+              <div class="branch-grid">
+                <button class="branch-choice is-selected" type="button" data-branch="Kololo" aria-pressed="true">
+                  <span class="branch-head"><b>Kololo</b><span class="branch-check" aria-hidden="true">✓</span></span>
+                  <small>Kampala, Uganda</small>
+                </button>
+                <button class="branch-choice" type="button" data-branch="Kira" aria-pressed="false">
+                  <span class="branch-head"><b>Kira</b><span class="branch-check" aria-hidden="true">✓</span></span>
+                  <small>Kampala, Uganda</small>
+                </button>
+              </div>
+              <p class="note"><b>Appointment times are confirmed by the team.</b> This is a request, not a live availability calendar.</p>
+              <div class="step-foot"><span>Selected branch: <b id="chosen-branch-label">Kololo</b></span><button class="link-button" type="button" data-scroll-to="#step-2">Next step <span aria-hidden="true">→</span></button></div>
+            </article>
+
+            <article class="step-card" id="step-2" style="--i:1">
+              <span class="step-pill">Step 2 · Review</span>
+              <h3>Your request, ready to review.</h3>
+              <p>We prepare a message from the details you picked. You stay in control before it is sent.</p>
+              <div class="whatsapp-preview">
+                <div class="preview-header"><span class="preview-avatar" aria-hidden="true">m+</span><span><b>Mirembe Health</b><small>Message preview · not sent</small></span></div>
+                <div class="preview-message" id="whatsapp-preview-text"></div>
+              </div>
+              <div class="step-foot"><span>Nothing is sent until you press <b>Send</b> in WhatsApp.</span><button class="link-button" type="button" id="preview-edit">Edit my choices <span aria-hidden="true">↑</span></button></div>
+            </article>
+
+            <article class="step-card" id="step-3" style="--i:2">
+              <span class="step-pill">Step 3 · Arrive</span>
+              <h3>Know which branch you’re heading to.</h3>
+              <p>Switch between Kololo and Kira to highlight your neighbourhood.</p>
+              <div class="map-card">
+                <div class="map-top"><span>Kampala, Uganda</span><span>Schematic · not to scale</span></div>
+                <div class="map-wrap">
+                  <svg class="map-drawing" viewBox="0 0 680 300" role="img" aria-label="Stylised map of Kampala neighbourhoods, not to scale">
+                    <path class="map-water" d="M0 218C95 190 115 238 190 213S300 169 360 194 480 238 550 205 635 186 680 201V300H0Z"/>
+                    <path class="map-road road-wide" d="M-10 72C110 105 170 15 275 65S440 140 690 78"/>
+                    <path class="map-road" d="M60-10C130 80 110 140 195 190S320 260 380 330"/>
+                    <path class="map-road" d="M330-20C300 65 375 95 410 150S470 210 510 330"/>
+                    <path class="map-road" d="M-10 158C120 142 185 130 280 170S500 120 690 160"/>
+                    <path class="map-road" d="M505-10C475 55 525 105 585 155S640 225 650 315"/>
+                    <path class="map-minor" d="M10 30 650 260M20 270 620 35M135 0 540 290M0 120 670 240"/>
+                    <text x="38" y="35" class="map-area">KAMPALA</text>
+                    <text x="80" y="122" class="map-place">CENTRAL</text>
+                    <text x="310" y="34" class="map-place">KOLOLO</text>
+                    <text x="530" y="112" class="map-place">KIRA</text>
+                    <text x="390" y="250" class="map-place">NAKAWA</text>
+                    <g class="map-marker is-active" data-map-pin="Kololo" transform="translate(355 82)" tabindex="0" role="button" aria-label="Select Kololo branch"><circle class="marker-halo" r="19"/><circle class="marker-core" r="9"/><text x="18" y="-13">01</text></g>
+                    <g class="map-marker" data-map-pin="Kira" transform="translate(565 126)" tabindex="0" role="button" aria-label="Select Kira branch"><circle class="marker-halo" r="19"/><circle class="marker-core" r="9"/><text x="18" y="-13">02</text></g>
+                  </svg>
+                  <div class="map-caption"><b id="map-selected-name">Kololo branch</b><span>Selected neighbourhood</span></div>
+                </div>
+                <div class="map-switch">
+                  <button type="button" class="map-branch is-active" data-map-branch="Kololo">01 · Kololo</button>
+                  <button type="button" class="map-branch" data-map-branch="Kira">02 · Kira</button>
+                </div>
+              </div>
+              <p class="note"><b>Before you set off:</b> confirm the street address and appointment time with the clinic. Urgent cases are assessed according to clinical priority.</p>
+              <div class="step-foot"><span>Need help finding the branch? <b>Ask us on WhatsApp.</b></span><a class="link-button" href="#book">Start a request <span aria-hidden="true">↑</span></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section page-shell" id="team" aria-labelledby="team-title">
+        <div class="section-heading">
+          <p class="eyebrow">Professional care</p>
+          <h2 id="team-title" class="display">People and standards <span>you can feel confident in.</span></h2>
+          <p class="lede">Practitioner names and current registration details should be confirmed before publication.</p>
+        </div>
+        <div class="credential-grid">
+          <article class="credential-card corner-frame">
+            <svg class="credential-art" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-heart"/></svg>
+            <span class="credential-index">01 / Medical</span>
+            <h3>General Practitioner</h3>
+            <p>Family consultations, routine assessments and appropriate follow-up care.</p>
+            <div class="credential-rule"><b>UMDPC</b><span>Registration details to verify</span></div>
+          </article>
+          <article class="credential-card corner-frame">
+            <svg class="credential-art" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-tooth"/></svg>
+            <span class="credential-index">02 / Dental</span>
+            <h3>Dental Surgeon</h3>
+            <p>Oral health assessments, preventive dentistry and treatment planning.</p>
+            <div class="credential-rule"><b>UMDPC</b><span>Registration details to verify</span></div>
+          </article>
+          <article class="credential-card corner-frame">
+            <svg class="credential-art" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-capsule"/></svg>
+            <span class="credential-index">03 / Pharmacy</span>
+            <h3>Senior Pharmacist</h3>
+            <p>Medicine counselling, prescription review and pharmacy guidance.</p>
+            <div class="credential-rule"><b>PSU / NDA</b><span>Licence details to verify</span></div>
+          </article>
+        </div>
+        <p class="footnote">Credential labels identify the relevant verification bodies only. They are not a claim that any individual or facility has been verified.</p>
+      </section>
+
+      <section class="page-shell" aria-labelledby="pharmacy-title">
+        <div class="pharmacy">
+          <svg class="pharmacy-art" viewBox="0 0 120 120" aria-hidden="true"><use href="#art-capsule"/></svg>
+          <div>
+            <p class="eyebrow">Pharmacy support</p>
+            <h2 id="pharmacy-title">Need a refill or everyday essentials?</h2>
+            <p>Send a pharmacy enquiry and the team can guide you on availability, prescription requirements and collection options.</p>
+          </div>
+          <a class="btn btn-yellow" href="#book" data-set-department="Pharmacy support">Ask the pharmacy <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="section page-shell" id="locations" aria-labelledby="locations-title">
+        <div class="section-heading">
+          <p class="eyebrow">Find your branch</p>
+          <h2 id="locations-title" class="display">Care within reach <span>in Kampala.</span></h2>
+          <p class="lede">Choose Kololo or Kira when you make your request. The clinic team will confirm the exact address and opening hours.</p>
+        </div>
+        <div class="location-cards">
+          <article class="location-card">
+            <span class="location-tag">Branch 01</span>
+            <h3>Kololo</h3>
+            <p>Kampala, Uganda</p>
+            <dl><div><dt>Address</dt><dd>Exact street address to confirm</dd></div><div><dt>Opening hours</dt><dd>Confirm with the clinic</dd></div></dl>
+            <button type="button" class="btn btn-dark btn-sm location-select" data-location-select="Kololo">Choose Kololo ↗</button>
+          </article>
+          <article class="location-card">
+            <span class="location-tag">Branch 02</span>
+            <h3>Kira</h3>
+            <p>Kampala, Uganda</p>
+            <dl><div><dt>Address</dt><dd>Exact street address to confirm</dd></div><div><dt>Opening hours</dt><dd>Confirm with the clinic</dd></div></dl>
+            <button type="button" class="btn btn-dark btn-sm location-select" data-location-select="Kira">Choose Kira ↗</button>
+          </article>
+        </div>
+        <p class="footnote">Branch details shown here are placeholders for this portfolio demo. Confirm real addresses, hours and phone numbers before launch.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER: sits underneath the page and is uncovered as the sheet scrolls away. -->
+  <footer class="site-footer">
+    <div class="footer-cta page-shell">
+      <p class="eyebrow">Your next step</p>
+      <h2 class="display">Let’s make your <span>visit a little easier.</span></h2>
+      <a class="btn btn-yellow" href="#top">Plan your visit <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="footer-bottom page-shell">
+      <a class="brand brand-light" href="#top"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">mirembe<span>health</span></span></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#care">Care services</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#locations">Locations</a>
+      </nav>
+      <small>© <span id="year"></span> Mirembe Health · Demo concept</small>
+    </div>
+  </footer>
+
+  <div class="toast" id="site-toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
