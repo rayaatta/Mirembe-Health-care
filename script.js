@@ -15,8 +15,17 @@
     clinicWhatsApp: '256700000000',
     clinicName: 'Mirembe Health',
     defaultBranch: 'Kololo',
+    mapZoom: 17,
     toastDuration: 2600,
     navHideAfter: 80,
+  };
+
+
+  // Fixed map points. Kololo is on Acacia Avenue; Kira is the Kira council offices
+  // that the branch address sits opposite. Confirm exact pins with the clinic.
+  const BRANCHES = {
+    Kololo: { address: 'Plot 14, Acacia Avenue, Kololo, Kampala', lat: 0.33828, lng: 32.58658 },
+    Kira: { address: 'Kira–Najjera Road, Opposite Kira Town Council, Kampala', lat: 0.39750, lng: 32.64104 },
   };
 
   const CATEGORIES = {
@@ -73,7 +82,9 @@
     useSelections: $('#use-selections'),
     preview: $('#whatsapp-preview-text'),
     branchLabel: $('#chosen-branch-label'),
-    mapName: $('#map-selected-name'),
+    mapFrame: $('#map-frame'),
+    mapAddress: $('#map-address'),
+    mapOpen: $('#map-open'),
     toast: $('#site-toast'),
     nav: $('#site-nav'),
     menuToggle: $('#menu-toggle'),
@@ -134,11 +145,25 @@
   // ---------------------------------------------------------------------------
   // Branch selection: one function keeps the form, cards, map and preview in sync
   // ---------------------------------------------------------------------------
+  function mapPoint({ lat, lng }) {
+    return `${lat},${lng}`;
+  }
+
+  /** Point the embedded Google Map and its "open" links at the chosen branch. */
+  function updateMap(branch) {
+    const info = BRANCHES[branch];
+    const point = mapPoint(info);
+    const embed = `https://www.google.com/maps?q=${point}&z=${CONFIG.mapZoom}&output=embed`;
+    if (dom.mapFrame.getAttribute('src') !== embed) dom.mapFrame.setAttribute('src', embed);
+    dom.mapAddress.textContent = info.address;
+    dom.mapOpen.href = `https://www.google.com/maps/search/?api=1&query=${point}`;
+  }
+
   function setBranch(branch) {
     state.branch = branch;
     dom.branch.value = branch;
     dom.branchLabel.textContent = branch;
-    dom.mapName.textContent = `${branch} branch`;
+    updateMap(branch);
 
     $$('.branch-choice').forEach(button => {
       const active = button.dataset.branch === branch;
@@ -146,7 +171,6 @@
       button.setAttribute('aria-pressed', String(active));
     });
     $$('.map-branch').forEach(button => button.classList.toggle('is-active', button.dataset.mapBranch === branch));
-    $$('.map-marker').forEach(pin => pin.classList.toggle('is-active', pin.dataset.mapPin === branch));
     $$('.location-select').forEach(button => {
       const target = button.dataset.locationSelect;
       button.textContent = target === branch ? `Selected · ${target} ✓` : `Choose ${target} ↗`;
@@ -156,18 +180,13 @@
   }
 
   function setupBranches() {
+    $$('[data-maps-link]').forEach(link => {
+      link.href = `https://www.google.com/maps/search/?api=1&query=${mapPoint(BRANCHES[link.dataset.mapsLink])}`;
+    });
+
     $$('.branch-choice').forEach(button => button.addEventListener('click', () => setBranch(button.dataset.branch)));
     $$('.map-branch').forEach(button => button.addEventListener('click', () => setBranch(button.dataset.mapBranch)));
 
-    $$('.map-marker').forEach(pin => {
-      pin.addEventListener('click', () => setBranch(pin.dataset.mapPin));
-      pin.addEventListener('keydown', event => {
-        if (event.key === 'Enter' || event.key === ' ') {
-          event.preventDefault();
-          setBranch(pin.dataset.mapPin);
-        }
-      });
-    });
 
     $$('.location-select').forEach(button => button.addEventListener('click', () => {
       const branch = button.dataset.locationSelect;
