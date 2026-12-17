@@ -231,31 +231,15 @@
             <article class="step-card" id="step-3" style="--i:2">
               <span class="step-pill">Step 3 · Arrive</span>
               <h3>Know which branch you’re heading to.</h3>
-              <p>Switch between Kololo and Kira to highlight your neighbourhood.</p>
+              <p>Switch between Kololo and Kira to see the branch on Google Maps.</p>
               <div class="map-card">
-                <div class="map-top"><span>Kampala, Uganda</span><span>Schematic · not to scale</span></div>
+                <div class="map-top"><span id="map-address">Plot 14, Acacia Avenue, Kololo, Kampala</span><a class="map-open" id="map-open" href="https://www.google.com/maps" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
                 <div class="map-wrap">
-                  <svg class="map-drawing" viewBox="0 0 680 300" role="img" aria-label="Stylised map of Kampala neighbourhoods, not to scale">
-                    <path class="map-water" d="M0 218C95 190 115 238 190 213S300 169 360 194 480 238 550 205 635 186 680 201V300H0Z"/>
-                    <path class="map-road road-wide" d="M-10 72C110 105 170 15 275 65S440 140 690 78"/>
-                    <path class="map-road" d="M60-10C130 80 110 140 195 190S320 260 380 330"/>
-                    <path class="map-road" d="M330-20C300 65 375 95 410 150S470 210 510 330"/>
-                    <path class="map-road" d="M-10 158C120 142 185 130 280 170S500 120 690 160"/>
-                    <path class="map-road" d="M505-10C475 55 525 105 585 155S640 225 650 315"/>
-                    <path class="map-minor" d="M10 30 650 260M20 270 620 35M135 0 540 290M0 120 670 240"/>
-                    <text x="38" y="35" class="map-area">KAMPALA</text>
-                    <text x="80" y="122" class="map-place">CENTRAL</text>
-                    <text x="310" y="34" class="map-place">KOLOLO</text>
-                    <text x="530" y="112" class="map-place">KIRA</text>
-                    <text x="390" y="250" class="map-place">NAKAWA</text>
-                    <g class="map-marker is-active" data-map-pin="Kololo" transform="translate(355 82)" tabindex="0" role="button" aria-label="Select Kololo branch"><circle class="marker-halo" r="19"/><circle class="marker-core" r="9"/><text x="18" y="-13">01</text></g>
-                    <g class="map-marker" data-map-pin="Kira" transform="translate(565 126)" tabindex="0" role="button" aria-label="Select Kira branch"><circle class="marker-halo" r="19"/><circle class="marker-core" r="9"/><text x="18" y="-13">02</text></g>
-                  </svg>
-                  <div class="map-caption"><b id="map-selected-name">Kololo branch</b><span>Selected neighbourhood</span></div>
+                  <iframe id="map-frame" title="Google Map showing the selected branch" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
                 </div>
                 <div class="map-switch">
-                  <button type="button" class="map-branch is-active" data-map-branch="Kololo">01 · Kololo</button>
-                  <button type="button" class="map-branch" data-map-branch="Kira">02 · Kira</button>
+                  <button type="button" class="map-branch is-active" data-map-branch="Kololo">Kololo</button>
+                  <button type="button" class="map-branch" data-map-branch="Kira">Kira</button>
                 </div>
               </div>
               <p class="note"><b>Before you set off:</b> confirm the street address and appointment time with the clinic. Urgent cases are assessed according to clinical priority.</p>
@@ -320,14 +304,14 @@
             <h3>Kololo</h3>
             <p>Kampala, Uganda</p>
             <dl><div><dt>Address</dt><dd>Plot 14, Acacia Avenue, Kololo, Kampala</dd></div><div><dt>Opening hours</dt><dd>Monday–Saturday, 8:00am–7:00pm (Sunday: 9:00am–3:00pm)</dd></div></dl>
-            <button type="button" class="btn btn-dark btn-sm location-select" data-location-select="Kololo">Choose Kololo ↗</button>
+            <div class="location-actions"><button type="button" class="btn btn-dark btn-sm location-select" data-location-select="Kololo">Choose Kololo ↗</button><a class="maps-link" data-maps-link="Kololo" href="https://www.google.com/maps" target="_blank" rel="noopener">View on Google Maps ↗</a></div>
           </article>
           <article class="location-card">
             <span class="location-tag">Branch 02</span>
             <h3>Kira</h3>
             <p>Kampala, Uganda</p>
             <dl><div><dt>Address</dt><dd>Kira–Najjera Road, Opposite Kira Town Council, Kampala</dd></div><div><dt>Opening hours</dt><dd>Monday–Saturday, 8:00am–8:00pm (Sunday: 9:00am–4:00pm)</dd></div></dl>
-            <button type="button" class="btn btn-dark btn-sm location-select" data-location-select="Kira">Choose Kira ↗</button>
+            <div class="location-actions"><button type="button" class="btn btn-dark btn-sm location-select" data-location-select="Kira">Choose Kira ↗</button><a class="maps-link" data-maps-link="Kira" href="https://www.google.com/maps" target="_blank" rel="noopener">View on Google Maps ↗</a></div>
           </article>
         </div>
       </section>
